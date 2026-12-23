@@ -1,0 +1,8 @@
+  
+
+1. ipconfig /all : To get your system network information
+2. ns lookup: To resolve Ip address from domain name Or vice versa is also possible.
+3. ping : To check whether the host is reachable or not.
+4. tracert (Trace root): To get the path or the hops the packet is taking to reach to host.
+5. netstat: To identify current active connection in you system.
+
